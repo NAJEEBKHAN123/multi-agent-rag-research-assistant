@@ -1,0 +1,10 @@
+# Artificial Intelligence Research Trends 2024
+
+Artificial Intelligence (AI) continues to evolve at a breakneck pace. Several key trends are shaping the landscape in 2024:
+
+1. **Agentic Workflows**: Moving beyond simple chat interfaces, AI is being deployed as "agents" that can plan, use tools, and collaborate to solve complex multi-step problems.
+2. **Retrieval-Augmented Generation (RAG)**: To combat hallucinations, RAG remains the gold standard for grounding LLMs in private or specialized data.
+3. **Small Language Models (SLMs)**: While GPT-4 and Gemini 1.5 Pro lead in capability, smaller models like Phi-3 or Llama-3-8B are becoming highly efficient for specific tasks.
+4. **Multimodality**: AI can now natively process and generate text, images, audio, and video in a single unified model.
+
+This project, the "Multi-Agent RAG Research Assistant", combines two of these trends (Agentic Workflows and RAG) to provide high-quality research outputs.
